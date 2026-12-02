@@ -1,0 +1,47 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "醫案啓蒙（京都大學藏刊本）轉錄 / Ian keimō: Transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-03",
+  "repository-code": "https://github.com/poplolioi11/ian-keimo-kyoto-rb00000827",
+  "url": "https://github.com/poplolioi11/ian-keimo-kyoto-rb00000827",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "History of Medicine",
+    "醫學史",
+    "History of Japanese Medicine",
+    "日本醫學史",
+    "Medical Case Histories",
+    "醫案",
+    "Clinical Documentation",
+    "臨床紀錄",
+    "History of Medical Education",
+    "醫學教育史",
+    "Edo Period",
+    "江戶時代",
+    "Historical Japanese",
+    "歷史日語",
+    "Classical Chinese",
+    "漢文",
+    "Katakana",
+    "片假名",
+    "Woodblock Printing",
+    "木刻印刷",
+    "IIIF",
+    "TEI XML",
+    "醫案啓蒙",
+    "毉案啓蒙",
+    "Ian keimō",
+    "堀元厚"
+  ],
+  "doi": "10.5281/zenodo.24763965"
+}
